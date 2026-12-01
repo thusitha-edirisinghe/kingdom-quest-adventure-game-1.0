@@ -1,0 +1,15 @@
+# Compiled Java files
+*.class
+*.jar
+*.war
+
+# Apache NetBeans build and private folders
+/build/
+/dist/
+/nbproject/private/
+
+# IntelliJ IDEA and Maven folders
+.idea/
+/out/
+/target/
+*.iml
